@@ -1,0 +1,5 @@
+# One target per line. Copy to targets.txt and run:
+#   python blh_scanner.py --targets targets.txt
+# Only list systems you own or are explicitly authorised to test.
+https://example.com
+https://www.example.org

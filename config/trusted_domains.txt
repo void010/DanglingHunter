@@ -1,0 +1,20 @@
+# Well-known domains that are skipped when checking outbound links.
+# One domain per line; subdomains are matched automatically (google.com also covers www.google.com).
+# Lines starting with # are comments.
+bing.com
+bloomberg.com
+ey.com
+facebook.com
+fb.com
+google.com
+googleapis.com
+gov.uk
+instagram.com
+linkedin.com
+microsoft.com
+oracle.com
+twitter.com
+w3.org
+x.com
+yahoo.com
+youtube.com

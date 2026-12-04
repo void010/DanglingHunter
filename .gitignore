@@ -1,0 +1,4 @@
+results/
+targets.txt
+__pycache__/
+*.pyc
