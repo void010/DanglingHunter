@@ -1,0 +1,5 @@
+# Extra first-party domains to treat as internal (crawled, and included in fuzzable URL / JS analysis).
+# The target's own domain and its subdomains are always in scope; list additional owned domains here.
+# Example:
+# example-cdn.net
+# example-api.com
